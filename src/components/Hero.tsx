@@ -1,13 +1,9 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { Sparkles, ArrowRight, ShieldCheck, Zap } from 'lucide-react'
-import { toast } from 'sonner'
+import { Link } from 'react-router-dom'
 
 export const Hero: React.FC = () => {
-  const handleNotify = () => {
-    toast.success('Welcome to Akili Forge! Exploring the future...')
-  }
-
   return (
     <div className="relative min-h-[90vh] flex items-center overflow-hidden">
       {/* Background Image with Overlay */}
@@ -56,16 +52,19 @@ export const Hero: React.FC = () => {
             transition={{ duration: 0.5, delay: 0.6 }}
             className="flex flex-col sm:flex-row items-center justify-center gap-4"
           >
-            <button 
-              onClick={handleNotify}
+            <Link 
+              to="/pricing"
               className="w-full sm:w-auto px-8 py-4 bg-[#BE0000] text-white rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-[#a00000] transition-all transform hover:scale-105 active:scale-95 shadow-lg shadow-[#BE0000]/20"
             >
-              Get Started Now
+              Anza Bure (Start Free)
               <ArrowRight className="w-5 h-5" />
-            </button>
-            <button className="w-full sm:w-auto px-8 py-4 bg-white/5 text-white border border-white/10 rounded-xl font-bold hover:bg-white/10 transition-all">
-              Learn More
-            </button>
+            </Link>
+            <Link 
+              to="/app-library"
+              className="w-full sm:w-auto px-8 py-4 bg-white/5 text-white border border-white/10 rounded-xl font-bold hover:bg-white/10 transition-all text-center"
+            >
+              Explore Solutions
+            </Link>
           </motion.div>
 
           <motion.div 
