@@ -1,0 +1,16 @@
+:root {
+  --background: 222 47% 11%; /* #0D1B2A approximation */
+  --foreground: 210 40% 98%;
+  --primary: 0 100% 37%; /* #BE0000 */
+  --primary-foreground: 210 40% 98%;
+}
+
+.dark {
+  --background: 222 47% 11%;
+  --foreground: 210 40% 98%;
+}
+
+body {
+  background-color: #0D1B2A;
+  color: white;
+}
